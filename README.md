@@ -94,6 +94,6 @@ src/
 
 ## Autores
 
-- **Santiago Rueda Quintero**
-- **Erick Sebastian Perez Carvajalino**
-- **Eliecer Guevara Fuentes**
+- **BLADIMIR QUINTERO PAEZ**
+- **SIRLEY SOFIA MOLINA LEON**
+- **DIANYS NICOL LOPEZ VALDEZ**
