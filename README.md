@@ -3,6 +3,11 @@
 Aplicación web interactiva desarrollada con **React + TypeScript + Vite** para la resolución, visualización gráfica y desglose algebraico paso a paso (en **LaTeX / KaTeX**) de problemas de análisis numérico.
 
 ---
+<img width="1920" height="949" alt="image" src="https://github.com/user-attachments/assets/ff3c5d20-0525-4182-b424-f036c9f901e1" />
+
+<img width="1920" height="949" alt="image" src="https://github.com/user-attachments/assets/f619bb6e-bcc3-4d6e-b240-e85cc36824d9" />
+
+
 
 ## Características Principales
 
