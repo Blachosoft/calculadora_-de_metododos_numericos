@@ -18,6 +18,8 @@ Aplicación web interactiva desarrollada con **React + TypeScript + Vite** para 
 - **Despeje Automático $g(x)$:** Transformación algebraica asistida para métodos de Punto Fijo e Iteración Secuencial, además de pivoteo para dominancia diagonal en sistemas lineales.
 - **Modo Claro / Oscuro y Barra de Ayuda Matemática:** Entrada con vista previa en tiempo real en formato matemático.
 
+<img width="606" height="941" alt="image" src="https://github.com/user-attachments/assets/2cd52628-9470-489a-81d7-0dc9b110e912" />
+
 ---
 
 ## Métodos Numéricos Incluidos
