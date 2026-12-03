@@ -1,0 +1,81 @@
+.math-helper-bar {
+    margin-top: 8px;
+    margin-bottom: 8px;
+    padding: 8px 10px;
+    background: var(--bg-surface-alt);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+}
+
+.helper-bar-title {
+    display: block;
+    font-size: 0.72rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--text-muted);
+    margin-bottom: 6px;
+}
+
+.math-helper-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    align-items: center;
+}
+
+.math-helper-btn {
+    flex: 1 0 auto;
+    min-width: 32px;
+    height: 30px;
+    padding: 0 6px;
+    background: var(--bg-card);
+    border: 1px solid var(--border-strong);
+    border-radius: 6px;
+    color: var(--text-primary);
+    font-size: 0.85rem;
+    font-weight: 600;
+    font-family: inherit;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.15s ease;
+    user-select: none;
+}
+
+.math-helper-btn:hover {
+    background: var(--accent-blue-bg);
+    border-color: var(--accent-blue);
+    color: var(--accent-blue-text);
+    transform: translateY(-1px);
+}
+
+.math-helper-btn:active {
+    transform: translateY(0);
+    background: var(--accent-blue-bg-hover);
+}
+
+.math-helper-btn.action-btn.del-btn {
+    background: var(--accent-danger-bg-soft);
+    border-color: var(--accent-danger-border-strong);
+    color: var(--accent-danger-text);
+}
+
+.math-helper-btn.action-btn.del-btn:hover {
+    background: var(--accent-danger-bg-hover);
+    color: var(--accent-danger-text-hover);
+}
+
+.math-helper-btn.action-btn.clear-btn {
+    background: var(--bg-surface);
+    border-color: var(--border-strong);
+    color: var(--text-secondary);
+    font-weight: 700;
+    font-size: 0.78rem;
+}
+
+.math-helper-btn.action-btn.clear-btn:hover {
+    background: var(--bg-surface-hover);
+    color: var(--text-primary);
+}

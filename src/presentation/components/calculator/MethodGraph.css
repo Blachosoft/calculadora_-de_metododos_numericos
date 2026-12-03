@@ -1,0 +1,93 @@
+.method-graph-card {
+    background: var(--bg-card);
+    border-radius: 16px;
+    padding: 18px 20px;
+    border: 1px solid var(--border-color);
+    box-shadow: var(--shadow-card);
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    transition: background-color 0.25s ease, border-color 0.25s ease;
+}
+
+.method-graph-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--border-subtle);
+}
+
+.method-graph-title {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 0;
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--text-primary);
+}
+
+.method-graph-legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: var(--text-tertiary);
+}
+
+.legend-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.legend-swatch {
+    width: 12px;
+    height: 12px;
+    border-radius: 3px;
+    display: inline-block;
+}
+
+.legend-line {
+    width: 18px;
+    height: 3px;
+    border-radius: 2px;
+    display: inline-block;
+}
+
+.legend-dot {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    display: inline-block;
+}
+
+.method-graph-svg-wrap {
+    width: 100%;
+    background: var(--bg-surface);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    padding: 8px;
+    overflow: hidden;
+}
+
+.method-graph-svg {
+    width: 100%;
+    height: auto;
+    max-height: 300px;
+    display: block;
+}
+
+@media (max-width: 640px) {
+    .method-graph-card {
+        padding: 14px;
+    }
+    .method-graph-legend {
+        gap: 10px;
+        font-size: 0.74rem;
+    }
+}

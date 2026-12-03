@@ -1,0 +1,85 @@
+.keypad-container {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 10px;
+    background-color: transparent;
+}
+
+.keypad-btn {
+    border: none;
+    border-radius: 6px;
+    padding: 12px 5px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.1s ease-in-out;
+    box-shadow: 0 4px 0 rgba(148, 163, 184, 0.8);
+    font-family: 'Inter', sans-serif;
+}
+
+.keypad-btn:active {
+    transform: translateY(4px);
+    box-shadow: 0 0 0 rgba(148, 163, 184, 0.35);
+}
+
+.btn-number {
+    background-color: #f0f0f0;
+    color: #111;
+}
+
+.btn-number:hover {
+    background-color: #fff;
+}
+
+.btn-math,
+.btn-variable {
+    background-color: #dbeafe;
+    color: #111;
+    font-size: 0.9rem;
+    box-shadow: 0 3px 0 #93c5fd;
+}
+
+.btn-math:hover,
+.btn-variable:hover {
+    background-color: #bfdbfe;
+}
+
+.btn-operator {
+    background-color: #d1fae5;
+    color: #111;
+}
+
+.btn-function {
+    background-color: #eab308;
+    /* Yellow */
+    color: #111;
+}
+
+.btn-function-ac {
+    background-color: #ef4444;
+    /* Red */
+    color: #fff;
+}
+
+.btn-equals {
+    background-color: #3b82f6;
+    /* Blue */
+    color: #fff;
+    grid-column: span 1;
+}
+
+.btn-operator:hover {
+    background-color: #a7f3d0;
+}
+
+.btn-function:hover {
+    background-color: #fde047;
+}
+
+.btn-function-ac:hover {
+    background-color: #f87171;
+}
+
+.btn-equals:hover {
+    background-color: #60a5fa;
+}

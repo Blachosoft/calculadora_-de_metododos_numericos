@@ -1,0 +1,58 @@
+.katsio-display-container {
+    background-color: #a8b8a5;
+    /* Classic calculator green-grey LCD screen */
+    padding: 10px;
+    border-radius: 8px;
+    border: 4px solid #93c5fd;
+    box-shadow: inset 0px 4px 6px rgba(15, 23, 42, 0.15);
+    margin-bottom: 20px;
+}
+
+.display-screen {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    min-height: 120px;
+    max-height: 500px;
+    overflow-y: auto;
+    font-family: 'JetBrains Mono', 'Courier New', monospace;
+    color: #111;
+    text-align: right;
+    padding: 5px;
+    transition: min-height 0.3s ease;
+}
+
+.katsio-display-container.linear-mode-screen .display-screen {
+    min-height: 400px;
+}
+
+.display-preview {
+    font-size: 1.1rem;
+    color: rgba(0, 0, 0, 0.7);
+    min-height: 35px;
+    padding-bottom: 5px;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+    margin-bottom: 5px;
+}
+
+.display-expression-input {
+    font-size: 1.1rem;
+    letter-spacing: 1px;
+    background: transparent;
+    border: none;
+    color: #111;
+    font-family: inherit;
+    text-align: right;
+    width: 100%;
+    outline: none;
+    padding: 0;
+    margin: 5px 0;
+}
+
+.display-result {
+    margin-top: auto;
+    font-size: 2.22rem;
+    font-weight: 800;
+    color: #000;
+    letter-spacing: -1px;
+}
